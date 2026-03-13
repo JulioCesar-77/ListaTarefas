@@ -46,4 +46,26 @@ public class TarefaRepository {
     public void deleteById(Long id) {
         tarefas.remove(id);
     }
+
+    public List<Tarefa> findPendentes() {
+        List<Tarefa> resultado = new ArrayList<>();
+
+        for (Tarefa tarefa : tarefas.values()) {
+            if(!tarefa.isConcluida()) {
+                resultado.add(tarefa);
+            }
+        }
+        return resultado;
+    }
+
+    public List<Tarefa> findConcluidos() {
+        List<Tarefa> resultado = new ArrayList<>();
+
+        for (Tarefa tarefa : tarefas.values()) {
+            if(tarefa.isConcluida()) {
+                resultado.add(tarefa);
+            }
+        }
+       return resultado;
+    }
 }

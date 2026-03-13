@@ -239,3 +239,19 @@ textarea.form-control {
     gap: 5px;
     flex-wrap: wrap;
 }
+
+.filtro-btn {
+    padding: 6px 12px;
+    text-decoration: none;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-right: 5px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(33, 127, 235);
+    transition-duration: 10ms;
+    
+}
+
+.filtro-btn:hover {
+    background-color: rgb(82, 102, 121);
+}

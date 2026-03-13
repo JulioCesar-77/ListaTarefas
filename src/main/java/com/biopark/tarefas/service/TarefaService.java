@@ -24,6 +24,26 @@ public class TarefaService {
         return tarefaRepository.findAll();
     }
 
+    public List<Tarefa> listarPendentes() {
+        return tarefaRepository.findPendentes();
+    }
+
+    public List<Tarefa> listarConcluidos() {
+        return tarefaRepository.findConcluidos();
+    }
+
+    public int contarTodos() {
+        return tarefaRepository.findAll().size();
+    }
+
+    public int contarPendentes() {
+        return tarefaRepository.findPendentes().size();
+    }
+
+    public int contarConcluidos() {
+        return tarefaRepository.findConcluidos().size();
+    }
+
     public Optional<Tarefa> buscarPorId(Long id) {
         return tarefaRepository.findById(id);
     }

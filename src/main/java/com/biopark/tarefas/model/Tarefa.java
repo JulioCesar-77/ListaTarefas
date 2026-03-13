@@ -18,6 +18,18 @@ public class Tarefa {
 
     private Boolean concluida = false;
 
+    public Boolean getConcluida() {
+        return concluida;
+    }
+
+    public Boolean isConcluida() {
+        return concluida;
+    }
+
+    public void setConcluida(Boolean concluida) {
+        this.concluida = concluida;
+    }
+
     private LocalDate dataCriacao = LocalDate.now();
 
     public Tarefa() {
@@ -50,14 +62,6 @@ public class Tarefa {
 
     public void setDescricao(String descricao) {
         this.descricao = descricao;
-    }
-
-    public Boolean getConcluida() {
-        return concluida;
-    }
-
-    public void setConcluida(Boolean concluida) {
-        this.concluida = concluida;
     }
 
     public LocalDate getDataCriacao() {
